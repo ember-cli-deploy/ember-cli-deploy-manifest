@@ -22,7 +22,7 @@
     "ember-cli": "^3.28.6",
     "ember-cli-deploy-plugin": "^0.2.9",
     "eslint": "^8.42.0",
-    "glob": "^10.2.6",
+    "glob": "^14.0.6",
     "mocha": "^8.2.1",
     "release-it": "^14.2.1",
     "release-it-lerna-changelog": "^3.1.0",
